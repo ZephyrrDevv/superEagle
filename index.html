@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Super Eagle</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont/tabler-icons.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <aside>
+      <div class="logo_section">
+        <div class="logo">
+          <span><i class="ti ti-shield-filled"></i></span>
+          <h3 class="brand_name">SUPER EAGLES</h3>
+          <p>FC MANAGER</p>
+        </div>
+      </div>
+
+      <div class="nav">
+        <div class="main_nav">
+          <p>MAIN</p>
+          <div class="nav_btn">
+            <button class="dashboardBtn active">
+              <i class="ti ti-layout-dashboard"></i> Dashboard
+            </button>
+            <button class="squadBtn">
+              <i class="ti ti-users"></i> Squad <span>6</span>
+            </button>
+            <button class="fixtureBtn">
+              <i class="ti ti-clock"></i> Fixture
+            </button>
+          </div>
+        </div>
+
+        <div class="analytics_nav">
+          <p>ANALYTICS</p>
+
+          <div class="nav_btn">
+            <button class="statisticBtn">
+              <i class="ti ti-chart-bar"></i> Statistic
+            </button>
+            <button class="performanceBtn">
+              <i class="ti ti-star"></i> Performance
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="spacer"></div>
+
+      <div class="footer">
+        <div class="intro">
+          <p>TOURNAMENT</p>
+          <p>WORLD CUP 2026</p>
+          <p>Group Stage . USA/CAN/MEX</p>
+        </div>
+      </div>
+    </aside>
+
+    <main>
+      <!-- HEADER -->
+      <header>
+        <h3 id="pageTitle">DASHBOARD</h3>
+        <div class="toggle_ng">
+          <div class="toggle">
+            <button><i class="ti ti-sun"></i></button>
+            <button><i class="ti ti-moon"></i></button>
+          </div>
+
+          <div class="ng">
+            <span class="glow"></span>
+            <p>🇳🇬 Nigeria · Active</p>
+          </div>
+        </div>
+      </header>
+
+      <!-- DASHBOARD SECTION -->
+      <section id="dashboard" class="dashboard">
+        <div class="hero_total">
+          <div class="hero">
+            <p>Fifa World Cup 2026 . Group Stage</p>
+            <h2>SUPER EAGLES <span>FC</span></h2>
+            <p>Managing Nigeria's finest, 48 teams, one trophy 🏆</p>
+          </div>
+
+          <div class="totals">
+            <div class="total">
+              <h3 class="squad_count">6</h3>
+              <p>PLAYERS</p>
+            </div>
+
+            <div class="total">
+              <h3>14</h3>
+              <p>GOALS</p>
+            </div>
+
+            <div class="total">
+              <h3>9</h3>
+              <p>ASSISTS</p>
+            </div>
+
+            <div class="total">
+              <h3>W2</h3>
+              <p>RECORD</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="cards">
+          <div class="card g_color">
+            <p><i class="ti ti-users"></i></p>
+            <p>6</p>
+            <p>squad size</p>
+          </div>
+
+          <div class="card gd_color">
+            <p><i class="ti ti-clock"></i></p>
+            <p>14</p>
+            <p>Total Goals</p>
+          </div>
+
+          <div class="card g_color">
+            <p><i class="ti ti-activity"></i></p>
+            <p>9</p>
+            <p>Assists</p>
+          </div>
+
+          <div class="card gd_color">
+            <p><i class="ti ti-star"></i></p>
+            <p>5</p>
+            <p>Top Scorer Goals</p>
+          </div>
+        </div>
+
+        <div class="result_fixture">
+          <div class="top_scorer_card">
+            <p><i class="ti ti-star"></i> FINDTOPSCORER() RESULT</p>
+            <h3>VICTOR OSIMHEN</h3>
+            <p>Forward . #9 . Galatasaray</p>
+            <h3>5 <span>goals this tournament</span></h3>
+          </div>
+
+          <div class="next_fixture_card">
+            <p>NEXT FIXTURE</p>
+            <p>Nigeria vs Brazil</p>
+            <p>Round of 32 . Jun 30 . Dallas Stadium</p>
+            <div class="dashboard_recent_form">
+              <p>RECENT FORM</p>
+              <div class="recent_form_circles">
+                <span class="circle circle--w">W</span>
+                <span class="circle circle--w">W</span>
+                <span class="circle circle--d">D</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SQUAD SECTION -->
+      <section id="squad" class="squad">
+        <!-- SQUAD GRID -->
+        <div class="squad_grid">
+          <div class="squad_table">
+            <div class="table_header">
+              <h3>SQUAD ROSTER</h3>
+              <div class="sort">
+                <button class="sort_btn active" data-position="All">All</button>
+                <button class="sort_btn" data-position="FW">FW</button>
+                <button class="sort_btn" data-position="MF">MF</button>
+                <button class="sort_btn" data-position="DF">DF</button>
+                <button class="sort_btn" data-position="GK">GK</button>
+              </div>
+            </div>
+
+            <div class="table">
+              <div class="table_head">
+                <p>#</p>
+                <p>PLAYER</p>
+                <p>POSITION</p>
+                <p>GOALS</p>
+                <p>ASSISTS</p>
+                <p>CLUB</p>
+              </div>
+
+              <div class="table-data"></div>
+            </div>
+            <div class="console">
+              <div class="console_bar">
+                <div class="console_dots">
+                  <span class="dot dot--red"></span>
+                  <span class="dot dot--yellow"></span>
+                  <span class="dot dot--green"></span>
+                </div>
+                <p class="console_title">console.log — superEagles.js</p>
+                <button class="console_toggle" onclick="toggleConsole()">
+                  Hide
+                </button>
+              </div>
+
+              <div class="console_body">
+                <pre><code><span class="c-muted">// displaySquad()</span>
+  <span class="c-green">--- Super Eagles Squad ---</span>
+  <span class="c-white">Victor Osimhen</span> <span class="c-muted">| FW |</span> <span class="c-gold">⚽ 5 goals</span>
+  <span class="c-white">Kelechi Iheanacho</span> <span class="c-muted">| FW |</span> <span class="c-gold">⚽ 3 goals</span>
+  <span class="c-white">Frank Onyeka</span> <span class="c-muted">| MF |</span> <span class="c-gold">⚽ 2 goals</span>
+
+  <span class="c-muted">// findTopScorer()</span>
+  <span class="c-gold">🏆 Top Scorer: Victor Osimhen (5 goals)</span>
+
+  <span class="c-muted">// sortByGoals()</span>
+  <span class="c-green">Sorted: </span><span class="c-white">Osimhen, Iheanacho, Onyeka...</span>
+
+  <span class="c-muted">// destructuring player</span>
+  <span class="c-muted">const</span> <span class="c-green">{ name, goals }</span> <span class="c-muted">= squad[0]</span>
+  <span class="c-gold">→ name: "Victor Osimhen", goals: 5</span></code></pre>
+              </div>
+            </div>
+          </div>
+
+          <!-- ADD NEW PLAYER GRID -->
+          <div class="newplayer_grid">
+            <div class="newplayer_fixture">
+              <p><i class="ti ti-star"></i> FINDTOPSCORER()RESULT</p>
+              <h3>VICTOR OSIMHEN</h3>
+              <p>Forward . #9 . Galatasaray</p>
+              <h3>5 <span>goals this tournament</span></h3>
+            </div>
+
+            <div class="newplayer">
+              <h3>ADD NEW PLAYER</h3>
+
+              <div class="form_div">
+                <div class="form_d">
+                  <p>PLAYER NAME</p>
+                  <input
+                    id="newPlayer"
+                    type="text"
+                    placeholder="e.g. Wilfred Ndidi"
+                    required
+                  />
+                </div>
+
+                <div class="form_d">
+                  <p>TEAM</p>
+                  <input
+                    id="team"
+                    type="text"
+                    placeholder="e.g. Galatasaray"
+                    required
+                  />
+                </div>
+
+                <div class="form_d">
+                  <p>POSITION</p>
+                  <input
+                    id="newPosition"
+                    type="text"
+                    placeholder="FW / MF / DF / GK"
+                    required
+                  />
+                </div>
+
+                <div class="form_d">
+                  <p>JERSEY #</p>
+                  <input
+                    id="jerseyNumber"
+                    type="text"
+                    placeholder="e.g 04"
+                    required
+                  />
+                </div>
+
+                <div class="form_d">
+                  <p>GOALS</p>
+                  <input id="goals" type="number" placeholder="0" required />
+                </div>
+
+                <div class="form_d">
+                  <p>ASSISTS</p>
+                  <input id="assists" type="number" placeholder="0" required />
+                </div>
+              </div>
+
+              <button class="add_btn" id="add_btn">+ ADD TO SQUAD</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FIXTURE SECTION -->
+      <section id="fixture" class="fixture">
+        <h3>GROUP STAGE FIXTURE</h3>
+        <div class="stage_fixture">
+          <div class="stage">
+            <span>W</span>
+            <div class="match">
+              <p>Nigeria vs Argentina</p>
+              <p>Matchday 1 . Atlanta . Full Time</p>
+            </div>
+            <p>2-1</p>
+          </div>
+
+          <div class="stage">
+            <span class="badge--w">W</span>
+            <div class="match">
+              <p>Nigeria vs Japan</p>
+              <p>Matchday 2 . Houston . Full Time</p>
+            </div>
+            <p>3-0</p>
+          </div>
+
+          <div class="stage">
+            <span class="badge--d">D</span>
+            <div class="match">
+              <p>Nigeria vs Senegal</p>
+              <p>Matchday 3 . Atlanta . Full Time</p>
+            </div>
+            <p>1-1</p>
+          </div>
+
+          <div class="stage">
+            <span class="badge--unknown">?</span>
+            <div class="match">
+              <p>Round of 32 - TBD</p>
+              <p>Awaiting group stage results</p>
+            </div>
+            <p>VS</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- STATISTIC SECTION -->
+      <section id="statistic" class="statistic">
+        <h3>STATISTICS — GOALS THIS TOURNAMENT</h3>
+
+        <div class="goal_stat">
+          <p class="stat_name">Victor Osimhen</p>
+          <div class="stat_bar">
+            <span class="stat_fill stat_fill--gold"></span>
+          </div>
+          <p class="stat_num">5</p>
+        </div>
+
+        <div class="goal_stat">
+          <p class="stat_name">Kelechi Iheanacho</p>
+          <div class="stat_bar"><span class="stat_fill"></span></div>
+          <p class="stat_num">3</p>
+        </div>
+
+        <div class="goal_stat">
+          <p class="stat_name">Frank Onyeka</p>
+          <div class="stat_bar"><span class="stat_fill"></span></div>
+          <p class="stat_num">2</p>
+        </div>
+
+        <div class="goal_stat">
+          <p class="stat_name">W. Troost-Ekong</p>
+          <div class="stat_bar"><span class="stat_fill"></span></div>
+          <p class="stat_num">2</p>
+        </div>
+
+        <div class="goal_stat">
+          <p class="stat_name">Alex Iwobi</p>
+          <div class="stat_bar"><span class="stat_fill"></span></div>
+          <p class="stat_num">1</p>
+        </div>
+
+        <div class="goal_stat">
+          <p class="stat_name">Stanley Nwabali</p>
+          <div class="stat_bar"><span class="stat_fill"></span></div>
+          <p class="stat_num">1</p>
+        </div>
+      </section>
+
+      <!-- PERFORMANCE SECTION -->
+      <section id="performance" class="performance">
+        <h3>PERFORMANCE — GROUP STAGE</h3>
+
+        <div class="performance_cards">
+          <div class="performance_card performance_card--green">
+            <h2>2</h2>
+            <p>WINS</p>
+          </div>
+          <div class="performance_card performance_card--gold">
+            <h2>1</h2>
+            <p>DRAWS</p>
+          </div>
+          <div class="performance_card performance_card--gold">
+            <h2>0</h2>
+            <p>LOSSES</p>
+          </div>
+          <div class="performance_card performance_card--gold">
+            <h2>4.7</h2>
+            <p>GOALS / GAME</p>
+          </div>
+        </div>
+
+        <div class="recent_form">
+          <p class="form_label">RECENT FORM</p>
+          <div class="form_circles">
+            <span class="form_circle form_circle--w">W</span>
+            <span class="form_circle form_circle--w">W</span>
+            <span class="form_circle form_circle--d">D</span>
+          </div>
+        </div>
+      </section>
+
+      <div class="mobile_btns">
+        <div class="mobile_add_btn">
+          <button><i class="ti ti-plus"></i></button>
+        </div>
+        <div class="mobile_nav_btn">
+          <div>
+            <button class="dashboardBtn m_nav_btn active">
+              <i class="ti ti-layout-dashboard"></i>
+            </button>
+          </div>
+          <div class="squad_btn">
+            <button class="squadBtn m_nav_btn">
+              <i class="ti ti-users"></i>
+            </button>
+            <span class="squad_badge">6</span>
+          </div>
+          <div>
+            <button class="fixtureBtn m_nav_btn">
+              <i class="ti ti-clock"></i>
+            </button>
+          </div>
+          <div>
+            <button class="statisticBtn m_nav_btn">
+              <i class="ti ti-chart-bar"></i>
+            </button>
+          </div>
+          <div>
+            <button class="performanceBtn m_nav_btn">
+              <i class="ti ti-star"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
